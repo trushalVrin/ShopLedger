@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">ShopLedger reconstructed demo architecture</title>
+  <desc id="desc">Browser UI sends invoice requests to a Node HTTP server, which serves static files and routes API requests to the invoice engine and presentation-derived audit examples.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#386650"/></marker>
+    <style>
+      text{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#1b2924}
+      .title{font-size:30px;font-weight:700}.subtitle{font-size:15px;fill:#607068}.label{font-size:17px;font-weight:700}.small{font-size:14px;fill:#53645b}.box{fill:#fff;stroke:#bac9bd;stroke-width:2}.leaf{fill:#eef4ed;stroke:#8ca995;stroke-width:2}.flow{stroke:#386650;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1200" height="720" fill="#f7f5ef"/>
+  <text x="60" y="66" class="title">ShopLedger · reconstructed demo</text>
+  <text x="60" y="96" class="subtitle">Ticket 1 focus: invoice totals, GST rates, and SAVE10 discount cap</text>
+  <rect x="60" y="160" width="275" height="210" rx="14" class="box"/>
+  <text x="88" y="200" class="label">Browser UI</text>
+  <text x="88" y="235" class="small">public/index.html</text>
+  <text x="88" y="270" class="small">Audit list · invoice preview</text>
+  <text x="88" y="298" class="small">Local demo disclosure</text>
+  <rect x="445" y="160" width="310" height="210" rx="14" class="box"/>
+  <text x="475" y="200" class="label">Node HTTP server</text>
+  <text x="475" y="235" class="small">server.js</text>
+  <text x="475" y="270" class="small">Static files · /api/* routing</text>
+  <text x="475" y="298" class="small">Request validation · errors</text>
+  <rect x="860" y="130" width="275" height="170" rx="14" class="leaf"/>
+  <text x="890" y="170" class="label">Invoice API</text>
+  <text x="890" y="205" class="small">routes/api.js</text>
+  <text x="890" y="235" class="small">POST /api/invoice</text>
+  <rect x="860" y="360" width="275" height="170" rx="14" class="leaf"/>
+  <text x="890" y="400" class="label">Invoice engine</text>
+  <text x="890" y="435" class="small">lib/invoice-engine.js</text>
+  <text x="890" y="465" class="small">Item GST · capped coupon</text>
+  <rect x="445" y="450" width="310" height="170" rx="14" class="leaf"/>
+  <text x="475" y="490" class="label">Workshop examples</text>
+  <text x="475" y="525" class="small">lib/demo-orders.js</text>
+  <text x="475" y="555" class="small">Only facts stated on slide 15</text>
+  <path d="M335 265H435" class="flow"/>
+  <text x="355" y="245" class="small">HTTP</text>
+  <path d="M755 220H850" class="flow"/>
+  <text x="775" y="200" class="small">API route</text>
+  <path d="M997 300V350" class="flow"/>
+  <path d="M860 445H765" class="flow"/>
+  <text x="776" y="425" class="small">GET /api/audit</text>
+  <rect x="60" y="440" width="275" height="180" rx="14" fill="#fff8eb" stroke="#d9b879" stroke-width="2"/>
+  <text x="88" y="480" class="label">Important boundary</text>
+  <text x="88" y="515" class="small">Original repo modules and</text>
+  <text x="88" y="542" class="small">database were unavailable.</text>
+  <text x="88" y="579" class="small">This diagram describes this demo.</text>
+</svg>

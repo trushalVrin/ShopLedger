@@ -1,0 +1,14 @@
+{
+  "name": "shopledger-workshop-reconstruction",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local ShopLedger workshop reconstruction focused on GST invoice calculations.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
